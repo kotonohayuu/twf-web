@@ -30,7 +30,6 @@
 
 - GitHubへのpushにより、Cloudflare Pages（`twf-web.pages.dev`）へ自動デプロイされる。
 - セキュリティヘッダーは `_headers`、公開除外ファイルは `.assetsignore` で管理する。
-- 移行期間中の並行確認用に `vercel.json` も保持している（Vercel解約・削除後は削除可能）。
 
 ## 編集フロー
 
