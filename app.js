@@ -62,6 +62,7 @@ const CHAPTERS = [
   { slug: "hotline", prefix: "Hotline", released: "2025/06/26" },
   { slug: "file5", prefix: "ファイル5", released: "2026/07/31" },
   { slug: "my-soul", prefix: "My Soul", released: "2026/07/31" },
+  { slug: "rehearsal", prefix: "Rehearsal", released: "2026/12/16" },
   { slug: "felix", prefix: "シリーズ総括", note: "総括" }
 ];
 
@@ -124,7 +125,8 @@ const STAGE_ORDER = [
   "Bon's Burgers",
   "Hotline",
   "ファイル5",
-  "My Soul"
+  "My Soul",
+  "Rehearsal"
 ];
 const STAGE_ALL = STAGE_ORDER.length; // 全編を見た時点
 
@@ -340,6 +342,12 @@ const SECTION_CATEGORY_BY_ID = {
   "mysoul-1982": "event",
   "mysoul-thoughts": "analysis",
   "mysoul-trivia": "supplement",
+  "rehearsal-desc": "supplement",
+  "rehearsal-cartoon": "event",
+  "rehearsal-backstage": "event",
+  "rehearsal-wonderland": "event",
+  "rehearsal-thoughts": "analysis",
+  "rehearsal-trivia": "supplement",
   "felix-facts": "fact",
   "summary-walten": "fact",
   "summary-bon": "fact",
